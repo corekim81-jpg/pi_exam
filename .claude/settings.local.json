@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo *)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:pi.dev)",
+      "PowerShell(Copy-Item *)",
+      "Bash(node -e \"const { getProviders } = require\\('./node_modules/@earendil-works/pi-ai/dist/index.cjs'\\); const providers = getProviders\\(\\); console.log\\(providers.map\\(p => p.id\\).join\\('\\\\n'\\)\\);\")",
+      "Bash(npx tsx *)",
+      "Bash(npx tsc *)",
+      "Bash(curl -s http://192.168.0.42:11434/api/tags)",
+      "Bash(del src\\\\_debug-events.ts)",
+      "Bash(Remove-Item \"D:\\\\AI\\\\source\\\\pi\\\\pi_exam\\\\src\\\\_debug-events.ts\")",
+      "Bash(Remove-Item \"D:\\\\AI\\\\source\\\\pi\\\\pi_exam\\\\src\\\\chatbot_session.json\" -ErrorAction SilentlyContinue)",
+      "PowerShell(New-Item *)"
+    ]
+  }
+}

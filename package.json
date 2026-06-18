@@ -1,0 +1,32 @@
+{
+  "name": "pi-exam",
+  "version": "1.0.0",
+  "description": "@earendil-works/pi-ai 및 pi-agent-core 종합 예제",
+  "type": "module",
+  "scripts": {
+    "01": "tsx src/01-basic-complete.ts",
+    "02": "tsx src/02-streaming.ts",
+    "03": "tsx src/03-tool-calling.ts",
+    "04": "tsx src/04-vision.ts",
+    "05": "tsx src/05-thinking.ts",
+    "06": "tsx src/06-cross-provider.ts",
+    "07": "tsx src/07-agent.ts",
+    "08": "tsx src/08-context-serialization.ts",
+    "09": "tsx src/09-abort-cancel.ts",
+    "10": "tsx src/10-image-generation.ts",
+    "11": "tsx src/11-faux-testing.ts",
+    "12": "tsx src/12-model-discovery.ts",
+    "13": "tsx src/13-chatbot.ts",
+    "14": "tsx src/14-ollama.ts"
+  },
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "latest",
+    "@earendil-works/pi-ai": "latest",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "systemPrompt": "당신은 역사 전문가입니다.",
+  "messages": [
+    {
+      "role": "user",
+      "content": "조선왕조의 첫 번째 왕은 누구인가요?",
+      "timestamp": 1781673022820
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "# 조선왕조의 첫 번째 왕\n\n조선왕조의 첫 번째 왕은 **태조 이성계(太祖 李成桂)**입니다.\n\n## 주요 정보\n\n- **재위 기간**: 1392년 ~ 1398년\n- **건국**: 1392년 7월 17일 조선 건국 선포\n- **배경**: \n  - 고려 말기의 무장으로서 여몽전쟁에서 활약\n  - 위화도 회군(1388년)을 통해 권력 장악\n  - 고려를 멸망시키고 새로운 왕조 건설\n\n## 업적\n\n- 새로운 나라의 기틀 마련\n- 과전법 실시로 신분제 개편\n- 도읍을 한양(현재의 서울)으로 정함\n- 한글 창제의 기반 마련 (세종대왕 때 완성)\n\n태조 이성계는 이후 518년간 계속된 조선왕조의 기초를 다진 왕으로 평가됩니다."
+        }
+      ],
+      "api": "anthropic-messages",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "usage": {
+        "input": 59,
+        "output": 333,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "totalTokens": 392,
+        "cost": {
+          "input": 0.000059,
+          "output": 0.001665,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0.001724
+        },
+        "cacheWrite1h": 0
+      },
+      "stopReason": "stop",
+      "timestamp": 1781673022876,
+      "responseId": "msg_01VSCddQ3sSJNSz5o83KHHXT"
+    },
+    {
+      "role": "user",
+      "content": "그 왕이 조선을 건국한 연도는 언제인가요?",
+      "timestamp": 1781673026977
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "# 조선 건국 연도\n\n조선왕조는 **1392년**에 건국되었습니다.\n\n## 구체적인 일정\n\n- **건국 선포일**: 1392년 7월 17일\n- **태조 이성계**가 공식적으로 조선의 건국을 선포한 날짜입니다.\n\n이 해를 기준으로 조선은 약 500년 가까이 지속되다가 1910년 일제강점기에 멸망하게 됩니다."
+        }
+      ],
+      "api": "anthropic-messages",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "usage": {
+        "input": 420,
+        "output": 155,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "totalTokens": 575,
+        "cost": {
+          "input": 0.00041999999999999996,
+          "output": 0.0007750000000000001,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0.001195
+        },
+        "cacheWrite1h": 0
+      },
+      "stopReason": "stop",
+      "timestamp": 1781673026977,
+      "responseId": "msg_01VudgzkyzrK8mDcwaxZoXNR"
+    },
+    {
+      "role": "user",
+      "content": "조선의 수도는 어디였나요? 현재 지명도 알려 주세요.",
+      "timestamp": 1781673028890
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "# 조선의 수도\n\n## 수도의 변화\n\n**조선의 수도는 두 곳이었습니다:**\n\n### 1. **개경 (開京)** \n- **시대**: 1392년 ~ 1394년 (초기)\n- **현재 지명**: **개경/개주** - 현재의 **북한 개성**\n- 고려의 옛 수도를 처음 사용\n\n### 2. **한양 (漢陽)**\n- **시대**: 1394년 ~ 1910년 (대부분의 조선시대)\n- **현재 지명**: **서울**\n- 태조 이성계가 1394년에 도읍을 옮김\n- 조선 시대 대부분의 기간 동안 수도 역할\n\n## 요약\n\n태조는 건국 초기 개경을 수도로 삼았으나, **2년 후인 1394년에 한양(현재의 서울)으로 천도**하였습니다. 이후 한양은 조선왕조가 멸망할 때까지 약 500년 이상 수도로 기능했습니다."
+        }
+      ],
+      "api": "anthropic-messages",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "usage": {
+        "input": 608,
+        "output": 336,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "totalTokens": 944,
+        "cost": {
+          "input": 0.0006079999999999999,
+          "output": 0.00168,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0.002288
+        },
+        "cacheWrite1h": 0
+      },
+      "stopReason": "stop",
+      "timestamp": 1781673028890,
+      "responseId": "msg_01FhVqKaYXRk8d2FtnwSHb4Z"
+    },
+    {
+      "role": "user",
+      "content": "조선의 수도는 어디였나요? 현재 지명도 알려 주세요.",
+      "timestamp": 1781673192730
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "# 조선의 수도\n\n## 수도의 변화\n\n**조선의 수도는 두 곳이었습니다:**\n\n### 1. **개경 (開京)** \n- **시대**: 1392년 ~ 1394년 (초기)\n- **현재 지명**: **개성** (현재의 북한 개성시)\n- 고려의 옛 수도를 처음 사용\n\n### 2. **한양 (漢陽)**\n- **시대**: 1394년 ~ 1910년 (조선 대부분의 기간)\n- **현재 지명**: **서울**\n- 태조 이성계가 1394년에 도읍을 옮김\n- 조선 시대 대부분 동안 수도 역할\n\n## 요약\n\n태조는 건국 초기 개경을 수도로 삼았으나, **2년 후인 1394년에 한양(현재의 서울)으로 천도**하였습니다. 이후 한양은 조선왕조가 멸망할 때까지 약 500년 이상 수도로 기능했습니다."
+        }
+      ],
+      "api": "anthropic-messages",
+      "provider": "anthropic",
+      "model": "claude-haiku-4-5-20251001",
+      "usage": {
+        "input": 977,
+        "output": 329,
+        "cacheRead": 0,
+        "cacheWrite": 0,
+        "totalTokens": 1306,
+        "cost": {
+          "input": 0.000977,
+          "output": 0.0016450000000000002,
+          "cacheRead": 0,
+          "cacheWrite": 0,
+          "total": 0.002622
+        },
+        "cacheWrite1h": 0
+      },
+      "stopReason": "stop",
+      "timestamp": 1781673192782,
+      "responseId": "msg_01Jb2JmhcV7E1kN88QeGBxFP"
+    }
+  ]
+}
